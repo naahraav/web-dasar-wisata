@@ -1,0 +1,162 @@
+body {
+    padding: 0;
+    font-family: Arial;
+    margin: 0;
+    /* Membuat posisi body tetap, tapi biasanya sticky lebih pas di elemen spesifik seperti header */
+    position: sticky; 
+}
+
+header {
+    background-color: #e53935; /* Warna latar merah */
+    color: white;              /* Warna teks putih */
+    padding: 15px;
+    text-align: center;        /* Teks judul di tengah */
+    font-size: 24px;
+    font-weight: bold;
+    position: sticky;          /* Membuat header tetap muncul saat di-scroll */
+    top: 0;                    /* Posisi menempel di paling atas */
+    z-index: 1000;             /* Memastikan header berada di lapisan paling depan */
+}
+
+nav {
+    background-color: green;   /* Warna latar menu hijau */
+    display: flex;             /* Mengaktifkan flexbox untuk menyusun menu */
+    justify-content: center;   /* Menaruh link menu di tengah-tengah */
+    gap: 30px;                 /* Memberi jarak antar link menu */
+    padding: 20px;
+    position: sticky; 
+    top: 54px;                 /* Menempel tepat di bawah header merah */
+    z-index: 1000;             
+}
+
+nav a {
+    color: white;              /* Warna teks link menu */
+    text-decoration: none;     /* Menghilangkan garis bawah pada link */
+}
+
+nav a:hover { 
+    color: yellow;             /* Warna berubah kuning saat kursor menyentuh menu */
+}
+
+/* Pengaturan Galeri Gambar di Halaman Utama */
+.gallery {
+    display: flex;             /* Menyusun gambar ke samping */
+    justify-content: center;   /* Gambar berkumpul di tengah */
+    align-items: center;       /* Gambar rata secara vertikal */
+    gap: 10px;                 /* Jarak antar gambar */
+    margin-top: 20px;
+}
+
+.gallery img {
+    width: 400px;              /* Lebar tetap gambar galeri */
+    height: 250px;             /* Tinggi tetap gambar galeri */
+    border-radius: 10px;       /* Membuat sudut gambar melengkung */
+}
+
+/* CSS Pengaturan Gambar di Halaman Detail Wisata */
+.wisata {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.wisata img {
+    width: 600px;              /* Ukuran gambar di halaman detail dibuat lebih besar */
+    height: 400px;
+    border-radius: 10px;
+}
+
+/* Pengaturan Teks Paragraf Deskripsi */
+.paragraf {
+    max-width: 1000px;         /* Membatasi lebar teks agar tidak terlalu panjang ke samping */
+    margin: 0 auto;            /* Menengahkan blok teks secara otomatis */
+    text-align: center;        /* Membuat teks rata tengah */
+    line-height: 1.6;          /* Memberi spasi antar baris agar nyaman dibaca */
+    padding: 20px;             
+}
+
+/* Container untuk mengatur max panjang dan menengahkan maps */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 40px;
+    margin-bottom: 20px;
+}
+
+/* Untuk mengubah ukuran dari maps */
+.peta-frame {
+    width: 100%;
+    height: 550px;
+    border-radius: 20px;
+}
+
+.peta-frame iframe {
+    max-width: 90%;            /* Peta tidak akan melebihi lebar layar HP/Laptop */
+    border: 5px solid white;   /* Memberi bingkai putih pada peta */
+    border-radius: 15px;       /* Membuat sudut peta tumpul */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1); /* Efek bayangan halus di bawah peta */
+}
+
+/* Mengubah Link Menjadi Tampilan Tombol */
+.button-lanjut {
+    display: inline-block;     /* Supaya elemen bisa diberi padding dan margin */
+    padding: 12px 24px;
+    background-color: #2e7d32; /* Warna tombol hijau tua */
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background 0.3s; /* Efek transisi halus saat warna berubah */
+    margin-top: 20px;
+}
+
+.button-lanjut:hover {
+    background-color: red;     /* Tombol berubah merah saat disentuh kursor */
+    color: white;
+}
+
+/* Desain Kartu Profil */
+.profile-card {
+    max-width: 800px;
+    margin: 50px auto;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    overflow: hidden;          /* Memastikan isi profil tidak keluar dari border-radius */
+}
+
+.profile-header {
+    background-color: green; /* Header profil warna biru cerah */
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.profile-body {
+    display: flex;             /* Foto dan Tabel diletakkan bersebelahan */
+    padding: 30px;
+    gap: 30px;
+    align-items: center;       /* Menyejajarkan foto dan teks di tengah vertikal */
+}
+
+.profile-table {
+    width: 100%;
+    border-collapse: collapse; /* Menghilangkan spasi antar garis tabel */
+}
+
+.profile-table th {
+    text-align: left;          /* Judul kolom tabel rata kiri */
+    width: 35%;
+    padding: 12px;
+    background: #f9f9f9;       /* Warna latar tipis untuk judul kolom */
+    border-bottom: 1px solid #eee;
+}
+
+.profile-table td {
+    padding: 12px;
+    border-bottom: 1px solid #eee; /* Garis bawah tipis antar baris */
+}
